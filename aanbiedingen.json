@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "sources": ["folderz.nl", "supermarktscanner.nl", "allefolders.nl"],
+  "updated": "2026-12-05",
+  "sources": ["folderz.nl"],
   "deals": [
     {"store": "Lidl", "product": "Bellarom koffiebonen", "grams": 1200, "price": 9.99, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-06"},
     {"store": "DekaMarkt", "product": "Café Nova koffiebonen", "grams": 500, "price": 5.99, "normal": 9.29, "deal": "€3,30 korting", "qty": 1, "until": "2026-12-07"},
@@ -14,8 +14,6 @@
     {"store": "Albert Heijn", "product": "Douwe Egberts Excellent koffiebonen (Gold, Mocca)", "grams": 500, "price": 8.99, "normal": 11.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-06"},
     {"store": "Albert Heijn", "product": "L'OR koffiebonen (Forza, Onyx, Fortissimo, Crema Absolu)", "grams": 500, "price": 9.97, "normal": 13.29, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-06"},
     {"store": "Albert Heijn", "product": "L'OR Espresso Capri Dolce Vita koffiebonen", "grams": 450, "price": 9.97, "normal": 13.29, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-06"},
-    {"store": "Plus", "product": "Illy koffiebonen (Classico, Donker)", "grams": 250, "price": 5.66, "normal": 8.49, "deal": "2+1 gratis", "qty": 3, "until": "2026-12-08"},
-    {"store": "Poiesz", "product": "L'OR Espresso Forza koffiebonen", "grams": 500, "price": 13.29, "normal": 13.82, "deal": "Actieprijs", "qty": 1, "until": "2026-12-05"},
-    {"store": "Poiesz", "product": "L'OR Scandinavia koffiebonen", "grams": 450, "price": 13.69, "normal": 13.86, "deal": "Actieprijs", "qty": 1, "until": "2026-12-05"}
+    {"store": "Plus", "product": "Illy koffiebonen (Classico, Donker)", "grams": 250, "price": 5.66, "normal": 8.49, "deal": "2+1 gratis", "qty": 3, "until": "2026-12-08"}
   ]
 }
