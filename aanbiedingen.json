@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-07",
-  "sources": ["folderz.nl", "supermarktscanner.nl", "allefolders.nl"],
+  "updated": "2026-12-08",
+  "sources": ["koffieboonus.nl", "folderz.nl", "supermarktscanner.nl", "allefolders.nl"],
   "deals": [
-    {"store": "Vomar", "product": "Lazarro koffiebonen", "grams": 1000, "price": 8.99, "normal": 14.99, "deal": "€6,00 korting", "qty": 1, "until": "2026-12-12"},
-    {"store": "Albert Heijn", "product": "Australian Organic koffiebonen (5 soorten)", "grams": 500, "price": 6.50, "normal": 12.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-13"},
+    {"store": "Vomar", "product": "Lazarro koffiebonen", "grams": 1000, "price": 8.99, "normal": 14.99, "deal": "40% korting", "qty": 1, "until": "2026-12-12"},
+    {"store": "MCD", "product": "Café Nova koffiebonen", "grams": 500, "price": 5.99, "normal": 8.95, "deal": "33% korting", "qty": 1, "until": "2026-12-13"},
+    {"store": "Boon's Markt", "product": "Café Nova koffiebonen", "grams": 500, "price": 5.99, "normal": 8.75, "deal": "32% korting", "qty": 1, "until": "2026-12-13"},
+    {"store": "SPAR", "product": "SPAR Foodclub koffiebonen", "grams": 1000, "price": 12.99, "normal": 16.99, "deal": "€4,00 korting", "qty": 1, "until": "2026-12-16"},
+    {"store": "Albert Heijn", "product": "Australian Organic koffiebonen (5 soorten)", "grams": 500, "price": 6.5, "normal": 12.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-13"},
     {"store": "Albert Heijn", "product": "Australian City Roast koffiebonen (Brisbane, Sydney, Perth)", "grams": 400, "price": 5.25, "normal": 10.49, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-13"},
     {"store": "Aldi", "product": "Barissimo Bio & Origin koffiebonen", "grams": 1000, "price": 13.99, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-13"},
     {"store": "Jumbo", "product": "Douwe Egberts Aroma Rood koffiebonen voordeelpak", "grams": 1000, "price": 14.21, "normal": 18.95, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-08"},
-    {"store": "Albert Heijn", "product": "Douwe Egberts Excellent koffiebonen (Gold, Mocca)", "grams": 500, "price": 8.99, "normal": 11.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-13"}
+    {"store": "Jumbo", "product": "Douwe Egberts Espresso koffiebonen voordeelpak", "grams": 1000, "price": 15.97, "normal": 21.29, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-08"},
+    {"store": "Albert Heijn", "product": "Douwe Egberts Excellent Gold koffiebonen", "grams": 1000, "price": 17.24, "normal": 22.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-13"},
+    {"store": "Albert Heijn", "product": "Douwe Egberts Excellent koffiebonen (Gold, Mocca)", "grams": 500, "price": 8.99, "normal": 11.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-13"},
+    {"store": "Jumbo", "product": "Fairtrade Original Espresso koffiebonen", "grams": 500, "price": 8.99, "normal": 11.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-13"},
+    {"store": "Poiesz", "product": "L'OR Espresso koffiebonen (Onyx, Fortissimo)", "grams": 500, "price": 9.5, "normal": 13.82, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "Douwe Egberts Aroma Variaties koffiebonen (Mocca, Excellent)", "grams": 500, "price": 9.5, "normal": 12.47, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "Douwe Egberts Espresso Extra Dark koffiebonen", "grams": 500, "price": 9.5, "normal": 11.4, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "Douwe Egberts Décafé koffiebonen", "grams": 500, "price": 9.5, "normal": 11.3, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "Douwe Egberts koffiebonen (Intens, Espresso)", "grams": 500, "price": 9.5, "normal": 11.22, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "L'OR Capri koffiebonen", "grams": 450, "price": 9.5, "normal": 13.86, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Poiesz", "product": "Douwe Egberts Excellent koffiebonen (Brazil Colombia, Uganda Kenya)", "grams": 450, "price": 9.5, "normal": 12.94, "deal": "Actieprijs", "qty": 1, "until": "2026-12-12"},
+    {"store": "Plus", "product": "Illy koffiebonen blik (Classico, Donker)", "grams": 250, "price": 5.66, "normal": 8.49, "deal": "2+1 gratis", "qty": 3, "until": "2026-12-08"},
+    {"store": "Ekoplaza", "product": "Bocca Specialty koffiebonen (House Blend, Espresso Blend)", "grams": 500, "price": 16.79, "normal": 20.99, "deal": "20% korting", "qty": 1, "until": "2026-12-08"},
+    {"store": "Ekoplaza", "product": "Bocca koffiebonen (Espresso Blend, House Blend)", "grams": 250, "price": 9.19, "normal": 11.49, "deal": "20% korting", "qty": 1, "until": "2026-12-08"},
+    {"store": "Ekoplaza", "product": "Bocca Easy Rider koffiebonen", "grams": 250, "price": 9.59, "normal": 11.99, "deal": "20% korting", "qty": 1, "until": "2026-12-08"},
+    {"store": "Ekoplaza", "product": "Bocca koffiebonen (Ethiopia, Peru, Gusto, Soulmate)", "grams": 250, "price": 9.99, "normal": 12.49, "deal": "20% korting", "qty": 1, "until": "2026-12-08"}
   ]
 }
