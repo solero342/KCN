@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "sources": ["koffieboonus.nl", "supermarktscanner.nl", "checkdebonus.nl", "folderz.nl", "eerste.nl", "ekoplaza.nl"],
+  "updated": "2026-12-19",
+  "sources": ["koffieboonus.nl", "supermarktscanner.nl", "folderz.nl", "eerste.nl", "allefolders.nl", "ekoplaza.nl"],
   "deals": [
     {"store": "Jumbo", "product": "La Place koffiebonen (7 soorten)", "grams": 1000, "price": 10.0, "normal": 19.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-20"},
     {"store": "Nettorama", "product": "Bijzonder Lekker espressobonen", "grams": 1000, "price": 13.95, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-20"},
