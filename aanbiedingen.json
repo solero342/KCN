@@ -1,21 +1,16 @@
 {
-  "updated": "2026-12-19",
-  "sources": ["koffieboonus.nl", "supermarktscanner.nl", "folderz.nl", "eerste.nl", "allefolders.nl", "ekoplaza.nl"],
+  "updated": "2026-12-20",
+  "sources": ["koffieboonus.nl", "supermarktscanner.nl", "folderz.nl", "voordeelmuis.nl"],
   "deals": [
     {"store": "Jumbo", "product": "La Place koffiebonen (7 soorten)", "grams": 1000, "price": 10.0, "normal": 19.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-20"},
+    {"store": "Dirk", "product": "Lavazza Crema e Gusto Tradition koffiebonen", "grams": 1000, "price": 12.99, "normal": 19.95, "deal": "Actieprijs", "qty": 1, "until": "2026-12-26"},
     {"store": "Nettorama", "product": "Bijzonder Lekker espressobonen", "grams": 1000, "price": 13.95, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-20"},
-    {"store": "Poiesz", "product": "Douwe Egberts koffiebonen (5 soorten)", "grams": 500, "price": 7.0, "normal": 10.39, "deal": "2 voor €14,00", "qty": 2, "until": "2026-12-19"},
-    {"store": "Dirk", "product": "L'OR Espresso of Douwe Egberts Aroma Variaties koffiebonen (5 soorten)", "grams": 500, "price": 8.49, "normal": 10.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-19"},
     {"store": "Nettorama", "product": "Douwe Egberts Aroma Variaties of L'OR Forza/Fortissimo koffiebonen", "grams": 500, "price": 8.49, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-20"},
-    {"store": "Vomar", "product": "Lavazza koffiebonen", "grams": 500, "price": 8.99, "normal": 11.45, "deal": "Actieprijs", "qty": 1, "until": "2026-12-19"},
     {"store": "DekaMarkt", "product": "L'OR Espresso of Douwe Egberts Aroma Variaties koffiebonen (4 soorten)", "grams": 500, "price": 8.99, "normal": 11.75, "deal": "Actieprijs", "qty": 1, "until": "2026-12-21"},
-    {"store": "Dirk", "product": "Douwe Egberts Excellent Brazilië & Colombia koffiebonen", "grams": 450, "price": 8.49, "normal": 10.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-19"},
-    {"store": "DekaMarkt", "product": "L'OR Destinations of Douwe Egberts Kenia & Uganda koffiebonen (3 soorten)", "grams": 450, "price": 8.99, "normal": 12.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-21"},
-    {"store": "Hoogvliet", "product": "L'OR Espresso of Douwe Egberts Excellent/Mocca koffiebonen (5 soorten)", "grams": 500, "price": 9.99, "normal": 10.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"},
+    {"store": "Vomar", "product": "Douwe Egberts koffiebonen", "grams": 500, "price": 8.99, "normal": 10.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-26"},
+    {"store": "DekaMarkt", "product": "L'OR Destinations Scandinavia of Capri koffiebonen", "grams": 450, "price": 8.99, "normal": 12.99, "deal": "Actieprijs", "qty": 1, "until": "2026-12-21"},
+    {"store": "Hoogvliet", "product": "L'OR Espresso koffiebonen (3 soorten)", "grams": 500, "price": 9.99, "normal": 12.49, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"},
     {"store": "DekaMarkt", "product": "Darboven Café Intención koffiebonen", "grams": 500, "price": 10.01, "normal": 13.35, "deal": "25% korting", "qty": 1, "until": "2026-12-21"},
-    {"store": "Hoogvliet", "product": "L'OR Destinations Scandinavia of Capri koffiebonen", "grams": 450, "price": 9.99, "normal": 13.29, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"},
-    {"store": "Poiesz", "product": "L'OR Destinations Scandinavia koffiebonen", "grams": 450, "price": 9.99, "normal": 13.86, "deal": "Actieprijs", "qty": 1, "until": "2026-12-19"},
-    {"store": "Ekoplaza", "product": "Simon Lévelt koffiebonen (3 soorten)", "grams": 1000, "price": 25.86, "normal": 34.49, "deal": "25% korting", "qty": 1, "until": "2026-12-22"},
-    {"store": "Ekoplaza", "product": "Simon Lévelt koffiebonen (3 soorten)", "grams": 500, "price": 14.99, "normal": 19.99, "deal": "25% korting", "qty": 1, "until": "2026-12-22"}
+    {"store": "Hoogvliet", "product": "L'OR Destinations Scandinavia of Capri koffiebonen", "grams": 450, "price": 9.99, "normal": 13.29, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"}
   ]
 }
