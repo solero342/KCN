@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": ["folderz.nl", "supermarktscanner.nl", "ah.nl"],
   "deals": [
     {"store": "Albert Heijn", "product": "Perla Huisblends Aroma koffiebonen", "grams": 1000, "price": 7.50, "normal": 14.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
@@ -15,12 +15,10 @@
     {"store": "DekaMarkt", "product": "Douwe Egberts Decafé koffiebonen", "grams": 500, "price": 6.99, "normal": 10.49, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
     {"store": "DekaMarkt", "product": "Douwe Egberts Espresso koffiebonen", "grams": 500, "price": 6.99, "normal": 10.65, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
     {"store": "Jumbo", "product": "Douwe Egberts Aroma Rood koffiebonen", "grams": 500, "price": 7.49, "normal": 9.99, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-27"},
-    {"store": "Poiesz", "product": "Café Nova koffiebonen", "grams": 500, "price": 7.50, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2026-12-26"},
-    {"store": "Jumbo", "product": "Lavazza Crema e Gusto koffiebonen", "grams": 1000, "price": 15.36, "normal": 20.49, "deal": "25% korting", "qty": 1, "until": "2026-12-27"},
+    {"store": "Jumbo", "product": "Lavazza Crema e Gusto koffiebonen (2 soorten)", "grams": 1000, "price": 15.36, "normal": 20.49, "deal": "25% korting", "qty": 1, "until": "2026-12-27"},
     {"store": "Jumbo", "product": "Lavazza Qualità Rossa koffiebonen", "grams": 1000, "price": 15.74, "normal": 20.99, "deal": "25% korting", "qty": 1, "until": "2026-12-27"},
     {"store": "Jumbo", "product": "Douwe Egberts Intens koffiebonen", "grams": 500, "price": 8.09, "normal": 10.79, "deal": "2e halve prijs", "qty": 2, "until": "2026-12-27"},
     {"store": "Jumbo", "product": "Lavazza Espresso Italiano Classico koffiebonen", "grams": 1000, "price": 17.99, "normal": 23.99, "deal": "25% korting", "qty": 1, "until": "2026-12-27"},
-    {"store": "Hoogvliet", "product": "L'OR Espresso Fortissimo koffiebonen", "grams": 500, "price": 9.99, "normal": 12.49, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"},
     {"store": "Hoogvliet", "product": "L'OR Espresso Onyx koffiebonen", "grams": 500, "price": 9.99, "normal": 12.97, "deal": "Actieprijs", "qty": 1, "until": "2026-12-27"},
     {"store": "Jumbo", "product": "Lavazza Qualità Oro koffiebonen", "grams": 500, "price": 11.24, "normal": 14.99, "deal": "25% korting", "qty": 1, "until": "2026-12-27"}
   ]
