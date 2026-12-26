@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "sources": ["folderz.nl", "supermarktscanner.nl", "ah.nl"],
+  "updated": "2026-12-26",
+  "sources": ["supermarktscanner.nl", "folderz.nl", "ah.nl"],
   "deals": [
     {"store": "Albert Heijn", "product": "Perla Huisblends Aroma koffiebonen", "grams": 1000, "price": 7.50, "normal": 14.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
     {"store": "Albert Heijn", "product": "Perla Huisblends Aroma koffiebonen", "grams": 500, "price": 4.00, "normal": 7.99, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
@@ -8,7 +8,7 @@
     {"store": "Albert Heijn", "product": "Perla Huisblends Goud, Intens of Decaf koffiebonen", "grams": 500, "price": 4.25, "normal": 8.49, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
     {"store": "Albert Heijn", "product": "Perla Biologisch Espresso of Aroma koffiebonen", "grams": 500, "price": 4.40, "normal": 8.79, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
     {"store": "Albert Heijn", "product": "Perla Superiore Finest koffiebonen (3 soorten)", "grams": 1000, "price": 9.25, "normal": 18.49, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
-    {"store": "Albert Heijn", "product": "Perla Superiore Finest en Origins koffiebonen (6 soorten)", "grams": 500, "price": 4.90, "normal": 9.79, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
+    {"store": "Albert Heijn", "product": "Perla Superiore Finest, Origins en Italian roast koffiebonen (8 soorten)", "grams": 500, "price": 4.90, "normal": 9.79, "deal": "1+1 gratis", "qty": 2, "until": "2026-12-27"},
     {"store": "DekaMarkt", "product": "Segafredo koffiebonen", "grams": 500, "price": 5.99, "normal": 11.75, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
     {"store": "Dirk", "product": "Lavazza Crema e Gusto Tradition koffiebonen", "grams": 1000, "price": 12.99, "normal": 19.95, "deal": "Actieprijs", "qty": 1, "until": "2026-12-26"},
     {"store": "DekaMarkt", "product": "Douwe Egberts Aroma Rood koffiebonen", "grams": 500, "price": 6.99, "normal": 9.89, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
