@@ -1,19 +1,20 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sources": ["folderz.nl", "supermarktscanner.nl", "ah.nl"],
   "deals": [
     {"store": "Hoogvliet", "product": "Lazarro koffiebonen (alle soorten)", "grams": 1000, "price": 9.99, "normal": 13.99, "deal": "Actieprijs", "qty": 1, "until": "2027-01-05"},
-    {"store": "Jumbo", "product": "Melitta CaféBar Selection koffiebonen (4 soorten)", "grams": 1000, "price": 10.00, "normal": 19.99, "deal": "50% korting", "qty": 1, "until": "2027-01-03"},
-    {"store": "DekaMarkt", "product": "Segafredo koffiebonen", "grams": 500, "price": 5.99, "normal": 11.75, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
-    {"store": "DekaMarkt", "product": "Douwe Egberts Aroma Rood koffiebonen", "grams": 500, "price": 6.99, "normal": 9.89, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
-    {"store": "DekaMarkt", "product": "Douwe Egberts Decafé koffiebonen", "grams": 500, "price": 6.99, "normal": 10.49, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
-    {"store": "DekaMarkt", "product": "Douwe Egberts Espresso koffiebonen", "grams": 500, "price": 6.99, "normal": 10.65, "deal": "Actieprijs", "qty": 1, "until": "2026-12-28"},
+    {"store": "Jumbo", "product": "Melitta CaféBar Selection koffiebonen (4 soorten)", "grams": 1000, "price": 9.99, "normal": 19.99, "deal": "50% korting", "qty": 1, "until": "2027-01-03"},
+    {"store": "Dirk", "product": "Lavazza Crema e Gusto Tradizione koffiebonen", "grams": 1000, "price": 12.99, "normal": 19.95, "deal": "Actieprijs", "qty": 1, "until": "2027-01-01"},
+    {"store": "Aldi", "product": "Douwe Egberts koffiebonen", "grams": 500, "price": 6.99, "normal": 0, "deal": "Actieprijs", "qty": 1, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Aroma Rood koffiebonen voordeelpak", "grams": 1000, "price": 14.24, "normal": 18.99, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Aroma Rood koffiebonen", "grams": 500, "price": 7.49, "normal": 9.99, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Espresso of Intens koffiebonen voordeelpak", "grams": 1000, "price": 15.97, "normal": 21.29, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Espresso, Intens of Espresso extra donker koffiebonen", "grams": 500, "price": 8.09, "normal": 10.79, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Excellent Gold koffiebonen", "grams": 1000, "price": 17.24, "normal": 22.99, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
+    {"store": "Albert Heijn", "product": "Douwe Egberts Verfijnd koffiebonen", "grams": 500, "price": 8.62, "normal": 11.49, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
     {"store": "Albert Heijn", "product": "Douwe Egberts Excellent Gold of Mocca koffiebonen", "grams": 500, "price": 8.99, "normal": 11.99, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
-    {"store": "Albert Heijn", "product": "L'OR Espresso Fortissimo, Onyx, Forza of Crema Absolu Classique koffiebonen", "grams": 500, "price": 9.97, "normal": 13.29, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"}
+    {"store": "Albert Heijn", "product": "L'OR Espresso Fortissimo, Onyx, Forza of Crema Absolu Classique koffiebonen", "grams": 500, "price": 9.97, "normal": 13.29, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
+    {"store": "Albert Heijn", "product": "L'OR Espresso Origins Colombia koffiebonen", "grams": 500, "price": 10.49, "normal": 13.99, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"},
+    {"store": "Albert Heijn", "product": "L'OR Espresso Capri Dolce Vita koffiebonen", "grams": 450, "price": 9.97, "normal": 13.29, "deal": "2e halve prijs", "qty": 2, "until": "2027-01-03"}
   ]
 }
